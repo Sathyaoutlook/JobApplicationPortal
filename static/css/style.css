@@ -1,0 +1,70 @@
+body {
+    background-color: #f7f9fc;
+    font-family: 'Georgia', serif;
+    color: #333;
+}
+
+.container {
+    max-width: 800px;
+    margin-top: 40px;
+    margin-bottom: 40px;
+}
+
+.card {
+    border: none;
+    border-radius: 0.8rem;
+    box-shadow: 0 0.5rem 1rem rgba(0,0,0,.08);
+}
+
+.post-meta {
+    font-size: 0.9em;
+    color: #6c757d;
+    margin-bottom: 10px;
+}
+
+.post-tags .badge {
+    margin-right: 5px;
+}
+
+.post-content h1, .post-content h2, .post-content h3 {
+    color: #2c3e50;
+    margin-top: 1.5em;
+    margin-bottom: 0.5em;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+.post-content p {
+    line-height: 1.7;
+    margin-bottom: 1em;
+}
+
+.post-content ul, .post-content ol {
+    margin-bottom: 1em;
+    padding-left: 20px;
+}
+
+.post-content code {
+    background-color: #e9ecef;
+    padding: 2px 4px;
+    border-radius: 4px;
+    font-family: 'SFMono-Regular', Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.85em;
+}
+
+.post-content pre {
+    background-color: #272822; /* Dracula theme like */
+    color: #f8f8f2;
+    padding: 15px;
+    border-radius: 8px;
+    overflow-x: auto;
+    font-family: 'SFMono-Regular', Menlo, Monaco, Consolas, "Liberation Mono", "Courier New", monospace;
+    font-size: 0.85em;
+    margin-bottom: 1em;
+}
+
+.post-content pre code {
+    background-color: transparent;
+    color: inherit;
+    padding: 0;
+    border-radius: 0;
+}
